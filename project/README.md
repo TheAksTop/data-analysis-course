@@ -111,5 +111,3 @@ python3.12 -m venv .venv
 - [Карточка данных курса](https://github.com/riasnoi/data-analysis-course/blob/main/lessons/01-introduction/data/card.md).
 - [Снимок решений курса](https://github.com/riasnoi/data-analysis-course/blob/main/lessons/03-table-transformations/data/decisions.csv).
 - [Структурный ориентир: пример проекта](https://github.com/MihaylovvvR1/data-analysis-course/tree/main/project). Заимствована организация файлов; вопрос, расчёты и результаты отличаются.
-
-ИИ использовался как помощник при подготовке материалов. Приведённые показатели получены выполнением приложенного кода на указанном снимке данных.
